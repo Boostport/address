@@ -721,38 +721,26 @@ func TestGetCountry(t *testing.T) {
 					SubdivisionRegex: map[string]PostCodeRegexData{
 						"강화군": {
 							Regex: `^(?:230)`},
+						"검단구": {
+							Regex: `^(?:22[6-8]|23[45])`},
 						"계양구": {
 							Regex: `^(?:21[01])`},
 						"남동구": {
 							Regex: `^(?:21[5-7])`},
-						"동구": {
-							Regex: `^(?:225)`},
 						"미추홀구": {
 							Regex: `^(?:22[12])`},
 						"부평구": {
 							Regex: `^(?:21[34])`},
-						"서구": {
-							Regex: `^(?:22[6-8])`},
+						"서해구": {
+							Regex: `^(?:22[6-9])`},
 						"연수구": {
 							Regex: `^(?:2(?:19|20))`},
+						"영종구": {
+							Regex: `^(?:22[34]|23[23])`},
 						"옹진군": {
 							Regex: `^(?:231)`},
-						"중구": {
-							Regex: `^(?:22[34])`},
-					}},
-				"29": {
-					Regex: `^(?:6[12]\d{2})`,
-					SubdivisionRegex: map[string]PostCodeRegexData{
-						"광산구": {
-							Regex: `^(?:62[2-4])`},
-						"남구": {
-							Regex: `^(?:61[67])`},
-						"동구": {
-							Regex: `^(?:61[45])`},
-						"북구": {
-							Regex: `^(?:61[0-2])`},
-						"서구": {
-							Regex: `^(?:6(?:19|20))`},
+						"제물포구": {
+							Regex: `^(?:22[3-5])`},
 					}},
 				"30": {
 					Regex: `^(?:3[45]\d{2})`,
@@ -1055,54 +1043,6 @@ func TestGetCountry(t *testing.T) {
 							Regex: `^(?:56[12])`},
 						"진안군": {
 							Regex: `^(?:554)`},
-					}},
-				"46": {
-					Regex: `^(?:5[7-9]\d{2})`,
-					SubdivisionRegex: map[string]PostCodeRegexData{
-						"강진군": {
-							Regex: `^(?:592)`},
-						"고흥군": {
-							Regex: `^(?:595)`},
-						"곡성군": {
-							Regex: `^(?:575)`},
-						"광양시": {
-							Regex: `^(?:57[78])`},
-						"구례군": {
-							Regex: `^(?:576)`},
-						"나주시": {
-							Regex: `^(?:58[23])`},
-						"담양군": {
-							Regex: `^(?:573)`},
-						"목포시": {
-							Regex: `^(?:58[67])`},
-						"무안군": {
-							Regex: `^(?:585)`},
-						"보성군": {
-							Regex: `^(?:594)`},
-						"순천시": {
-							Regex: `^(?:5(?:79|80))`},
-						"신안군": {
-							Regex: `^(?:588)`},
-						"여수시": {
-							Regex: `^(?:59[67])`},
-						"영광군": {
-							Regex: `^(?:570)`},
-						"영암군": {
-							Regex: `^(?:584)`},
-						"완도군": {
-							Regex: `^(?:591)`},
-						"장성군": {
-							Regex: `^(?:572)`},
-						"장흥군": {
-							Regex: `^(?:593)`},
-						"진도군": {
-							Regex: `^(?:589)`},
-						"함평군": {
-							Regex: `^(?:571)`},
-						"해남군": {
-							Regex: `^(?:590)`},
-						"화순군": {
-							Regex: `^(?:581)`},
 					}},
 				"47": {
 					Regex: `^(?:(?:3[6-9]|40)\d{2})`,
@@ -1585,32 +1525,6 @@ func TestGetCountry(t *testing.T) {
 					},
 				},
 				{
-					ID:   "29",
-					Name: "Gwangju",
-					Localities: []LocalityData{
-						{
-							ID:   "북구",
-							Name: "Buk-gu",
-						},
-						{
-							ID:   "동구",
-							Name: "Dong-gu",
-						},
-						{
-							ID:   "광산구",
-							Name: "Gwangsan-gu",
-						},
-						{
-							ID:   "남구",
-							Name: "Nam-gu",
-						},
-						{
-							ID:   "서구",
-							Name: "Seo-gu",
-						},
-					},
-				},
-				{
 					ID:   "41",
 					Name: "Gyeonggi-do",
 					Localities: []LocalityData{
@@ -2047,20 +1961,20 @@ func TestGetCountry(t *testing.T) {
 							Name: "Bupyeong-gu",
 						},
 						{
-							ID:   "동구",
-							Name: "Dong-gu",
-						},
-						{
 							ID:   "강화군",
 							Name: "Ganghwa-gun",
+						},
+						{
+							ID:   "검단구",
+							Name: "Geomdan-gu",
 						},
 						{
 							ID:   "계양구",
 							Name: "Gyeyang-gu",
 						},
 						{
-							ID:   "중구",
-							Name: "Jung-gu",
+							ID:   "제물포구",
+							Name: "Jemulpo-gu",
 						},
 						{
 							ID:   "미추홀구",
@@ -2075,8 +1989,12 @@ func TestGetCountry(t *testing.T) {
 							Name: "Ongjin-gun",
 						},
 						{
-							ID:   "서구",
-							Name: "Seo-gu",
+							ID:   "서해구",
+							Name: "Seohae-gu",
+						},
+						{
+							ID:   "영종구",
+							Name: "Yeongjong-gu",
 						},
 						{
 							ID:   "연수구",
@@ -2167,100 +2085,6 @@ func TestGetCountry(t *testing.T) {
 						{
 							ID:   "완주군",
 							Name: "Wanju-gun",
-						},
-					},
-				},
-				{
-					ID:   "46",
-					Name: "Jeollanam-do",
-					Localities: []LocalityData{
-						{
-							ID:   "보성군",
-							Name: "Boseong-gun",
-						},
-						{
-							ID:   "담양군",
-							Name: "Damyang-gun",
-						},
-						{
-							ID:   "강진군",
-							Name: "Gangjin-gun",
-						},
-						{
-							ID:   "고흥군",
-							Name: "Goheung-gun",
-						},
-						{
-							ID:   "곡성군",
-							Name: "Gokseong-gun",
-						},
-						{
-							ID:   "구례군",
-							Name: "Gurye-gun",
-						},
-						{
-							ID:   "광양시",
-							Name: "Gwangyang-si",
-						},
-						{
-							ID:   "해남군",
-							Name: "Haenam-gun",
-						},
-						{
-							ID:   "함평군",
-							Name: "Hampyeong-gun",
-						},
-						{
-							ID:   "화순군",
-							Name: "Hwasun-gun",
-						},
-						{
-							ID:   "장흥군",
-							Name: "Jangheung-gun",
-						},
-						{
-							ID:   "장성군",
-							Name: "Jangseong-gun",
-						},
-						{
-							ID:   "진도군",
-							Name: "Jindo-gun",
-						},
-						{
-							ID:   "목포시",
-							Name: "Mokpo-si",
-						},
-						{
-							ID:   "무안군",
-							Name: "Muan-gun",
-						},
-						{
-							ID:   "나주시",
-							Name: "Naju-si",
-						},
-						{
-							ID:   "신안군",
-							Name: "Sinan-gun",
-						},
-						{
-							ID:   "순천시",
-							Name: "Suncheon-si",
-						},
-						{
-							ID:   "완도군",
-							Name: "Wando-gun",
-						},
-						{
-							ID:   "영암군",
-							Name: "Yeongam-gun",
-						},
-						{
-							ID:   "영광군",
-							Name: "Yeonggwang-gun",
-						},
-						{
-							ID:   "여수시",
-							Name: "Yeosu-si",
 						},
 					},
 				},
@@ -3011,32 +2835,6 @@ func TestGetCountry(t *testing.T) {
 					},
 				},
 				{
-					ID:   "29",
-					Name: "광주",
-					Localities: []LocalityData{
-						{
-							ID:   "광산구",
-							Name: "광산구",
-						},
-						{
-							ID:   "남구",
-							Name: "남구",
-						},
-						{
-							ID:   "동구",
-							Name: "동구",
-						},
-						{
-							ID:   "북구",
-							Name: "북구",
-						},
-						{
-							ID:   "서구",
-							Name: "서구",
-						},
-					},
-				},
-				{
 					ID:   "27",
 					Name: "대구",
 					Localities: []LocalityData{
@@ -3421,16 +3219,16 @@ func TestGetCountry(t *testing.T) {
 							Name: "강화군",
 						},
 						{
+							ID:   "검단구",
+							Name: "검단구",
+						},
+						{
 							ID:   "계양구",
 							Name: "계양구",
 						},
 						{
 							ID:   "남동구",
 							Name: "남동구",
-						},
-						{
-							ID:   "동구",
-							Name: "동구",
 						},
 						{
 							ID:   "미추홀구",
@@ -3441,114 +3239,24 @@ func TestGetCountry(t *testing.T) {
 							Name: "부평구",
 						},
 						{
-							ID:   "서구",
-							Name: "서구",
+							ID:   "서해구",
+							Name: "서해구",
 						},
 						{
 							ID:   "연수구",
 							Name: "연수구",
 						},
 						{
+							ID:   "영종구",
+							Name: "영종구",
+						},
+						{
 							ID:   "옹진군",
 							Name: "옹진군",
 						},
 						{
-							ID:   "중구",
-							Name: "중구",
-						},
-					},
-				},
-				{
-					ID:   "46",
-					Name: "전남",
-					Localities: []LocalityData{
-						{
-							ID:   "강진군",
-							Name: "강진군",
-						},
-						{
-							ID:   "고흥군",
-							Name: "고흥군",
-						},
-						{
-							ID:   "곡성군",
-							Name: "곡성군",
-						},
-						{
-							ID:   "광양시",
-							Name: "광양시",
-						},
-						{
-							ID:   "구례군",
-							Name: "구례군",
-						},
-						{
-							ID:   "나주시",
-							Name: "나주시",
-						},
-						{
-							ID:   "담양군",
-							Name: "담양군",
-						},
-						{
-							ID:   "목포시",
-							Name: "목포시",
-						},
-						{
-							ID:   "무안군",
-							Name: "무안군",
-						},
-						{
-							ID:   "보성군",
-							Name: "보성군",
-						},
-						{
-							ID:   "순천시",
-							Name: "순천시",
-						},
-						{
-							ID:   "신안군",
-							Name: "신안군",
-						},
-						{
-							ID:   "여수시",
-							Name: "여수시",
-						},
-						{
-							ID:   "영광군",
-							Name: "영광군",
-						},
-						{
-							ID:   "영암군",
-							Name: "영암군",
-						},
-						{
-							ID:   "완도군",
-							Name: "완도군",
-						},
-						{
-							ID:   "장성군",
-							Name: "장성군",
-						},
-						{
-							ID:   "장흥군",
-							Name: "장흥군",
-						},
-						{
-							ID:   "진도군",
-							Name: "진도군",
-						},
-						{
-							ID:   "함평군",
-							Name: "함평군",
-						},
-						{
-							ID:   "해남군",
-							Name: "해남군",
-						},
-						{
-							ID:   "화순군",
-							Name: "화순군",
+							ID:   "제물포구",
+							Name: "제물포구",
 						},
 					},
 				},
